@@ -1,5 +1,14 @@
 {'author': 'Andre Eckstein & Andreas Doehler',
- 'description': '',
+ 'description': 'Monitors NetApp E-Series storage systems via the SANtricity '
+                'REST API (special agent).\n'
+                '\n'
+                'Services: system, controllers, drives, volumes, storage '
+                'pools, interfaces,\n'
+                'batteries, drawers, ESMs, fans, power supplies, thermal '
+                'sensors, trays.\n'
+                'Includes performance metrics (IOPS, throughput, latency) from '
+                'the\n'
+                'analysed statistics endpoints.',
  'download_url': 'https://github.com/chexma/checkmk_plugin_netapp_eseries',
  'files': {'cmk_addons_plugins': ['netapp_eseries/agent_based/netapp_eseries_batteries.py',
                                   'netapp_eseries/agent_based/netapp_eseries_controllers.py',
@@ -21,7 +30,7 @@
                                   'netapp_eseries/special_agents/agent_netappeseries.py']},
  'name': 'netapp_eseries',
  'title': 'Netapp E-Series Checks',
- 'version': '3.5.0',
+ 'version': '3.5.1',
  'version.min_required': '2.5.0p1',
  'version.packaged': 'cmk-mkp-tool 3.0.0',
  'version.usable_until': '2.5.0p99'}

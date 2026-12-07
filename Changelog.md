@@ -5,6 +5,12 @@ and the release tags `v<version>`.
 
 ## [Unreleased]
 
+## [3.5.1] - 2026-12-07
+
+### Fixed
+
+- MKP: package description added (was empty)
+
 ## [3.5.0] - 2026-10-07
 
 ### Changed
